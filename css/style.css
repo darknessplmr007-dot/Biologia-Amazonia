@@ -135,23 +135,15 @@ a:hover {
     }
 }
 
-.img-principal {
-    width: 100%;
-    border-radius: 10px;
-    margin: 20px auto;
-    height: 600px;
-    width: 600px;
-    display: block;
-
-}
-
+.img-principal,
 .img-secundaria {
-    width: 600px;
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    object-fit: cover;
     display: block;
     margin: 20px auto;
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    height: 650px;
 }
 
 .footer {
